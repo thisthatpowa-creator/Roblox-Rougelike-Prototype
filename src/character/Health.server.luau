@@ -1,0 +1,2 @@
+-- Intentionally empty. A script named "Health" here replaces Roblox's default
+-- passive health regeneration, so healing has to come from spells and drops.

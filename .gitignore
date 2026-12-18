@@ -1,0 +1,7 @@
+# Studio makes these while a place file is open.
+*.rbxlx.lock
+*.rbxl.lock
+
+# Python's caches from the tools.
+__pycache__/
+*.pyc
